@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Canary Islands only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-29 15:08 UTC, BOE consolidated legislation, autonomous communities (open data): 37 addresses read; 0 added, 0 changed, 0 removed; the check failed; 26 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-11-29 16:08 UTC, BOE consolidated legislation, autonomous communities (open data): 37 addresses read; 0 added, 0 changed, 0 removed; the check failed; 26 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
@@ -18,6 +18,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-29 16:07](checks/2026-11.md#es-boe-autonomico-20261129t160728z) | boe-autonomico | 37 | 0 | 0 | 0 | 26 (0) | the check failed `publish-lag` | — |
 | [2026-11-29 15:07](checks/2026-11.md#es-boe-autonomico-20261129t150718z) | boe-autonomico | 37 | 0 | 0 | 0 | 26 (0) | the check failed `publish-lag` | — |
 | [2026-11-29 14:07](checks/2026-11.md#es-boe-autonomico-20261129t140721z) | boe-autonomico | 37 | 0 | 0 | 0 | 26 (0) | the check failed `publish-lag` | — |
 | [2026-11-29 12:47](checks/2026-11.md#es-boe-autonomico-20261129t124759z) | boe-autonomico | 37 | 0 | 0 | 0 | 26 (0) | the check failed `publish-lag` | — |
