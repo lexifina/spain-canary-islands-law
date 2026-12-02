@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-01T15:16:02Z",
+ "generated": "2026-12-02T15:16:32Z",
  "latest": {
   "boe-autonomico|spain/canary-islands/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {
     "awaiting_text": 0,
@@ -17,11 +17,11 @@
     "repo": 198,
     "source_in_scope": 203
    },
-   "check_id": "es-boe-autonomico-20261201T150714Z",
+   "check_id": "es-boe-autonomico-20261202T150725Z",
    "commits": null,
    "corpus": "spain/canary-islands/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-01T15:08:24Z",
+   "finished": "2026-12-02T15:08:35Z",
    "flags": [
     {
      "detail": "21 norms new or updated at the BOE over 7 days ago are not here in that form",
@@ -29,14 +29,14 @@
     }
    ],
    "gap": 26,
-   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261201T150536Z); this repository's data run to 2026-10-30; 4 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261202T150538Z); this repository's data run to 2026-10-30; 4 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 38,
+   "requests": 37,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -44,9 +44,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-01T12:45:26Z",
+   "snapshot": "2026-12-02T11:34:27Z",
    "source": "boe-autonomico",
-   "started": "2026-12-01T15:07:14Z",
+   "started": "2026-12-02T15:07:25Z",
    "unexplained": 0,
    "verify": null
   }
