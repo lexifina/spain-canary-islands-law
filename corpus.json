@@ -1,0 +1,21 @@
+{
+ "corpus": "es/canary-islands/acts",
+ "path": "spain/canary-islands/acts",
+ "acts": 198,
+ "future_branch": "futuro",
+ "publisher": "Agencia Estatal Boletín Oficial del Estado, legislación consolidada (www.boe.es)",
+ "name": "Canary Islands",
+ "code": "ES-CN",
+ "language": "es",
+ "coverage": "198 acts, 486 dated versions from 1983-04-30 to 2026-07-01",
+ "history": "in-force",
+ "history_from": "1983-04-30",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Agencia Estatal Boletín Oficial del Estado, legislación consolidada (www.boe.es).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
