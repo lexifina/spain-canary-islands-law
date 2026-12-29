@@ -6654,6 +6654,20 @@
      "sha256": "f65231181ec575306476692de79d1c214df56658449395fd0aeba9e6a2e7471d"
     }
    ]
+  },
+  {
+   "slug": "ley-2010-006",
+   "short": "Ley 6/2010, de 8 de julio",
+   "title": "Ley 6/2010, de 8 de julio, por la que se extinguen las Cámaras Agrarias de la Comunidad Autónoma de Canarias.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-12215",
+   "versions": [
+    {
+     "from": "2010-07-16",
+     "units": 10,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2010-12215",
+     "sha256": "6fc786256e3a5c69882eda03e1147bb288ca5477f8f30f776804ccddfabf3ece"
+    }
+   ]
   }
  ]
 }
