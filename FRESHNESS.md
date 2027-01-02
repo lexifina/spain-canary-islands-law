@@ -8,7 +8,7 @@ Cómo mide global-law lo actualizado que está cada país: [global-law FRESHNESS
 
 ### Legislación consolidada del BOE, comunidades autónomas (datos abiertos) · `spain/canary-islands/acts`
 
-- Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2027-01-01 06:07 UTC**.
+- Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2027-01-02 08:58 UTC**.
 - Normas en este repositorio: 199; al día con la fuente: 176; modificadas en la fuente después de la versión de aquí: 23; ya no están en la fuente: 0.
 - Compared with the source in this read: 1 of the 199 acts held here; the others were not compared in this read (see the check's note).
 - Sin publicar: 27 (modificada en la fuente después de la versión de aquí: 23, fuera del alcance de este repositorio: 4); sin motivo: 0.

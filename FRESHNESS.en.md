@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### BOE consolidated legislation, autonomous communities (open data) · `spain/canary-islands/acts`
 
-- The official source last read and every act held here checked against it: **2027-01-01 06:07 UTC**.
+- The official source last read and every act held here checked against it: **2027-01-02 08:58 UTC**.
 - Acts held here: 199; current at the source: 176; changed at the source since the version held here: 23; no longer at the source: 0.
 - Compared with the source in this read: 1 of the 199 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 27 (changed at the source since the version held here: 23, outside this repository's scope: 4); with no reason: 0.
